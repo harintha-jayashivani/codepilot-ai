@@ -1,0 +1,19 @@
+codepilot:
+  security:
+    # Test-only values (not secrets): 48 zero bytes / 32 zero bytes, base64 encoded.
+    jwt-secret: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+    token-encryption-key: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=
+  ai:
+    provider: stub
+    api-key: ""
+  rate-limit:
+    enabled: true
+    requests-per-minute: 1000
+    ai-requests-per-minute: 1000
+    auth-requests-per-minute: 1000
+  github:
+    client-id: test-client
+    client-secret: test-secret
+logging:
+  level:
+    com.codepilot: WARN
