@@ -1,0 +1,12 @@
+# Gitleaks configuration: default rules, plus an allowlist for intentionally fake credentials
+# used as fixtures by the secret-detection tests.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Test fixtures for secret detection/redaction"
+paths = [
+  '''backend/src/test/''',
+  '''frontend/src/.*\.test\.tsx?$''',
+  '''frontend/e2e/''',
+]
